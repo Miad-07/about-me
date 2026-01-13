@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Me</title>
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family: 'Segoe UI', sans-serif;
+    color:white;
+}
+.card{
+    max-width:420px;
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    backdrop-filter: blur(10px);
+    animation: fadeUp 1.2s ease;
+}
+img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #00ffd5;
+    margin-bottom:15px;
+    animation: glow 2s infinite alternate;
+}
+h1{
+    margin:10px 0;
+    font-size:28px;
+}
+p{
+    font-size:15px;
+    line-height:1.6;
+    opacity:.9;
+}
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+@keyframes glow{
+    from{box-shadow:0 0 10px #00ffd5;}
+    to{box-shadow:0 0 25px #00ffd5;}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+     
+    <h1>Miad Hasan</h1>
+    <p>
+        I am a dreamer and a learner, always trying to improve myself.
+        I believe in knowledge, discipline, and faith.
+        My journey is about growth, creativity, and building a better future.
+    </p>
+</div>
+
+</body>
+</html>
